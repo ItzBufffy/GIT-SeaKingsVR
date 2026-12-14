@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 80c92cd36d8f04c46819e3e681b3f4e6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sunLight: {instanceID: 0}
+  - proceduralSkybox: {instanceID: 0}
+  - cloudDomeMat: {fileID: 2100000, guid: 0b9cc375bf2a2bd499ea6de114908acb, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
