@@ -1,0 +1,50 @@
+﻿=== FOLDER STRUCTURE SUMMARY: Assets/RESOURCES/PhotonVR ===
+Date: 18.12.2026 15:54:06
+Total Subfolders: 8
+Total Files: 27
+Total Size: 349,33 KB
+
+--- FILE TYPES BREAKDOWN ---
+* .cs: 11
+* .prefab: 6
+* .fbx: 5
+* .mat: 3
+* .png: 2
+
+--- DIRECTORY TREE ---
+[PhotonVR/]
+  + [Assets/]
+    + [DefaultCosmetics/]
+      - Black.mat (2,08 KB)
+      - VRSunglasses.fbx (16,06 KB)
+      - VRTopHat.fbx (23,34 KB)
+      - White.mat (2,08 KB)
+    - PhotonVRLogo.png (110,63 KB)
+    - PhotonVRWide.png (8,18 KB)
+    - PlayerMaterial.mat (2,09 KB)
+    - VRBody.fbx (16,42 KB)
+    - VRHand.fbx (20,01 KB)
+    - VRHead.fbx (19,21 KB)
+  + [Prefabs/]
+    + [Testing/]
+      - ColourChanger.prefab (1,38 KB)
+      - CosmeticsChanger.prefab (1,39 KB)
+    - PhotonVRManager.prefab (1,46 KB)
+    - PhotonVRPlayerSpawner.prefab (1,35 KB)
+    - PhotonVRVoice.prefab (3,76 KB)
+  + [Scripts/]
+    + [Player/]
+      - PhotonVRPlayer.cs (3,8 KB)
+      - PhotonVRPlayerBody.cs (425 B)
+      - PhotonVRPlayerName.cs (826 B)
+      - PlayerSpawner.cs (660 B)
+    + [Saving/]
+      - PhotonVRValueSaver.cs (987 B)
+    + [Testing/]
+      - PhotonVRColourChanger.cs (305 B)
+      - PhotonVRColourChangerGUI.cs (704 B)
+      - PhotonVRCosmeticsChanger.cs (585 B)
+      - PhotonVRCosmeticsChangerGUI.cs (1,08 KB)
+    - PhotonVRManager.cs (15,55 KB)
+    - PhotonVRManagerGUI.cs (1,93 KB)
+  - Player.prefab (93,13 KB)

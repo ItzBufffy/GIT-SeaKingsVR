@@ -1,0 +1,89 @@
+﻿=== HIERARCHY SUMMARY: PLAYER_VR ===
+Date: 18.12.2026 14:58:05
+Total GameObjects: 13
+Root ActiveSelf / ActiveInHierarchy: True / True
+Root Tag / Layer: Untagged / Default (0)
+Root Pos / Rot / Scale: (-2,38, 1,45, 2,49) / (0, 0, 0) / (1, 1, 1)
+Missing Scripts: 3
+Total Mesh Vertices / Triangles (approx): 1580 / 2368
+
+--- COMPONENT COUNTS ---
+* Transform: 13
+* XROrigin: 1
+* AudioSource: 5
+* CharacterController: 1
+* MeshFilter: 3
+* MeshRenderer: 3
+* HandSurfaceAudio: 2
+* Rigidbody: 3
+* GORILLA_player: 1
+* scr_PLAYER: 1
+* scr_dbg_ArmMeasure: 1
+* Camera: 1
+* AudioListener: 1
+* TrackedPoseDriver: 1
+* SphereCollider: 5
+* UniversalAdditionalCameraData: 1
+* CapsuleCollider: 1
+* XRController: 2
+
+--- SHADERS USED ---
+* Universal Render Pipeline/Lit: 2 material slot(s)
+* Standard: 1 material slot(s)
+
+--- QUICK ANOMALY CHECKS ---
+* Non-(1,1,1) or non-uniform local scales: 2
+    - PLAYER_VR/R_HAND_sphere -> scale (0,02, 0,1, 0,07)
+    - PLAYER_VR/L_HAND_sphere -> scale (0,02, 0,1, 0,07)
+* SkinnedMeshRenderer with 0 bones: 0
+
+--- FULL HIERARCHY & COMPONENTS ---
+- PLAYER_VR (Tag: Untagged, Layer: Default, Pos: (-2,38, 1,45, 2,49), Rot: (0, 0, 0), Scale: (1, 1, 1))
+    * XROrigin (enabled: True)
+    * AudioSource (enabled: True)
+    * CharacterController (isTrigger: False)
+    [MISSING SCRIPT]
+  - R_HAND_sphere (Tag: Untagged, Layer: Default, Pos: (0, -0,19, 0), Rot: (0, 0, 0), Scale: (0,02, 0,1, 0,07))
+      * MeshFilter (Sphere (verts: 515))
+      * MeshRenderer (Mats: New Material [Universal Render Pipeline/Lit])
+      * AudioSource (enabled: True)
+      * HandSurfaceAudio (enabled: True)
+  - L_HAND_sphere (Tag: Untagged, Layer: Default, Pos: (0, -0,19, 0), Rot: (0, 0, 0), Scale: (0,02, 0,1, 0,07))
+      * MeshFilter (Sphere (verts: 515))
+      * MeshRenderer (Mats: New Material [Universal Render Pipeline/Lit])
+      * HandSurfaceAudio (enabled: True)
+      * AudioSource (enabled: True)
+  - PLAYER_body (Tag: Untagged, Layer: Default, Pos: (0, -0,19, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+      * Rigidbody (isKinematic: False, useGravity: True)
+      * GORILLA_player (enabled: True)
+      * scr_PLAYER (enabled: True)
+      * scr_dbg_ArmMeasure (enabled: True)
+    - Main Camera (Tag: MainCamera, Layer: , Pos: (0, 0,18, 0,04), Rot: (0, 0, 0), Scale: (1, 1, 1))
+        * Camera (enabled: True)
+        * AudioListener (enabled: True)
+        * TrackedPoseDriver (enabled: True)
+        * SphereCollider (isTrigger: False)
+        * UniversalAdditionalCameraData (enabled: True)
+      - Capsule (Tag: Untagged, Layer: , Pos: (0, -0,31, 0,01), Rot: (0, 0, 0), Scale: (1, 1, 1))
+          * MeshFilter (Capsule (verts: 550))
+          * MeshRenderer (Mats: Default-Material [Standard])
+          * CapsuleCollider (isTrigger: False)
+    - L_HAND_Controller (Tag: tag_HAND, Layer: layer_L_HAND, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+        * XRController (enabled: True)
+        * SphereCollider (isTrigger: True)
+        [MISSING SCRIPT]
+        * AudioSource (enabled: True)
+      - LeftFingerTip (Tag: IndexFinger, Layer: layer_L_HAND, Pos: (-0,02, -0,16, 0,04), Rot: (0, 0, 0), Scale: (1, 1, 1))
+          * SphereCollider (isTrigger: True)
+          * Rigidbody (isKinematic: True, useGravity: False)
+      - [L_HAND_Controller] Model Parent (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+    - R_HAND_Controller (Tag: tag_HAND, Layer: layer_R_HAND, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+        * XRController (enabled: True)
+        * SphereCollider (isTrigger: True)
+        [MISSING SCRIPT]
+        * AudioSource (enabled: True)
+      - RightFingerTip (Tag: IndexFinger, Layer: layer_R_HAND, Pos: (0, -0,15, 0,09), Rot: (0, 0, 0), Scale: (1, 1, 1))
+          * SphereCollider (isTrigger: True)
+          * Rigidbody (isKinematic: True, useGravity: False)
+      - [R_HAND_Controller] Model Parent (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+  - Trackables (Tag: Untagged, Layer: Default, Pos: (0, -0,19, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))

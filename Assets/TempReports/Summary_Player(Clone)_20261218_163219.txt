@@ -1,0 +1,148 @@
+﻿=== HIERARCHY SUMMARY: Player(Clone) ===
+Date: 18.12.2026 16:32:19
+Total GameObjects: 60
+Root ActiveSelf / ActiveInHierarchy: True / True
+Root Tag / Layer: Untagged / Default (0)
+Root Pos / Rot / Scale: (0, 0, 0) / (0, 0, 0) / (1,42, 1,42, 1,42)
+Missing Scripts: 0
+Total Mesh Vertices / Triangles (approx): 37946 / 53930
+
+--- COMPONENT COUNTS ---
+* Transform: 59
+* PhotonVRPlayer: 1
+* PhotonVoiceView: 1
+* PhotonView: 2
+* PhotonTransformView: 3
+* AudioSource: 1
+* Speaker: 1
+* MeshFilter: 8
+* MeshRenderer: 8
+* FastIKFabric: 2
+* XRHandController: 2
+* Animator: 2
+* PhotonAnimatorView: 2
+* SkinnedMeshRenderer: 1
+* RectTransform: 1
+* TextMeshPro: 1
+* PhotonVRPlayerBody: 1
+
+--- SHADERS USED ---
+* Universal Render Pipeline/Lit: 4 material slot(s)
+* Standard: 6 material slot(s)
+* TextMeshPro/Mobile/Distance Field: 1 material slot(s)
+
+--- QUICK ANOMALY CHECKS ---
+* Non-(1,1,1) or non-uniform local scales: 14
+    - Player(Clone) -> scale (1,42, 1,42, 1,42)
+    - Player(Clone)/Head/HeadCosmetics/VRTopHat -> scale (9,61, 9,61, 9,61)
+    - Player(Clone)/Head/HeadCosmetics/VRTopHatWhite -> scale (9,61, 9,61, 9,61)
+    - Player(Clone)/Head/FaceCosmetics/VRSunglasses -> scale (4,72, 4,72, 4,72)
+    - Player(Clone)/Head/FaceCosmetics/GooglyEyes/RightEye -> scale (0,05, 0,05, 0,05)
+    - Player(Clone)/Head/FaceCosmetics/GooglyEyes/RightEye/Pupil -> scale (0,33, 0,33, 0,33)
+    - Player(Clone)/Head/FaceCosmetics/GooglyEyes/LeftEye -> scale (-0,05, 0,05, 0,05)
+    - Player(Clone)/Head/FaceCosmetics/GooglyEyes/LeftEye/Pupil -> scale (0,33, 0,33, 0,33)
+    - Player(Clone)/Head/GEN_v8_2 -> scale (0,83, 0,83, 0,83)
+    - Player(Clone)/Head/GEN_v8_2/Armature -> scale (100, 100, 100)
+    - Player(Clone)/Head/GEN_v8_2/Armature/Torso/back_2/shoulder_1 L/shoulder_2 L/arm L/Hand_L -> scale (0,92, 0,92, 0,92)
+    - Player(Clone)/Head/GEN_v8_2/Armature/Torso/back_2/shoulder_1 R/shoulder_2 R/arm R/Hand_R -> scale (0,92, 0,92, 0,92)
+    - Player(Clone)/Head/GEN_v8_2/body -> scale (100, 100, 100)
+    - Player(Clone)/Head/Text (TMP) -> scale (0,41, 0,41, 0,41)
+* SkinnedMeshRenderer with 0 bones: 0
+
+--- FULL HIERARCHY & COMPONENTS ---
+- Player(Clone) (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1,42, 1,42, 1,42))
+    * PhotonVRPlayer (enabled: True)
+    * PhotonVoiceView (enabled: True)
+    * PhotonView (enabled: True)
+  - Head (Tag: Untagged, Layer: Default, Pos: (-1,67, 1,02, 1,78), Rot: (0, 0, 0), Scale: (1, 1, 1))
+      * PhotonTransformView (enabled: True)
+    - Speaker (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+        * AudioSource (enabled: True)
+        * Speaker (enabled: True)
+    - HeadCosmetics (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+      - VRTopHat [INACTIVE] (Tag: Untagged, Layer: Default, Pos: (0, 0,16, 0), Rot: (270,02, 0, 0), Scale: (9,61, 9,61, 9,61))
+          * MeshFilter (Cylinder (verts: 262))
+          * MeshRenderer (Mats: Hat [Universal Render Pipeline/Lit], Rim [Universal Render Pipeline/Lit])
+      - VRTopHatWhite [INACTIVE] (Tag: Untagged, Layer: Default, Pos: (0, 0,16, 0), Rot: (270,02, 0, 0), Scale: (9,61, 9,61, 9,61))
+          * MeshFilter (Cylinder (verts: 262))
+          * MeshRenderer (Mats: White [Standard], Rim [Universal Render Pipeline/Lit])
+    - FaceCosmetics (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+      - VRSunglasses [INACTIVE] (Tag: Untagged, Layer: Default, Pos: (0, 0, 0,13), Rot: (270,02, 0, 0), Scale: (4,72, 4,72, 4,72))
+          * MeshFilter (Cube (verts: 148))
+          * MeshRenderer (Mats: Black [Standard])
+      - GooglyEyes [INACTIVE] (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+        - RightEye (Tag: Untagged, Layer: Default, Pos: (0,04, 0, 0,1), Rot: (0, 0, 0), Scale: (0,05, 0,05, 0,05))
+            * MeshFilter (Sphere (verts: 515))
+            * MeshRenderer (Mats: Default-Material [Standard])
+          - Pupil (Tag: Untagged, Layer: Default, Pos: (0,13, 0, 0,39), Rot: (0, 0, 0), Scale: (0,33, 0,33, 0,33))
+              * MeshFilter (Sphere (verts: 515))
+              * MeshRenderer (Mats: Black [Standard])
+        - LeftEye (Tag: Untagged, Layer: Default, Pos: (-0,04, 0, 0,1), Rot: (0, 0, 0), Scale: (-0,05, 0,05, 0,05))
+            * MeshFilter (Sphere (verts: 515))
+            * MeshRenderer (Mats: Default-Material [Standard])
+          - Pupil (Tag: Untagged, Layer: Default, Pos: (0,13, 0, 0,39), Rot: (0, 0, 0), Scale: (0,33, 0,33, 0,33))
+              * MeshFilter (Sphere (verts: 515))
+              * MeshRenderer (Mats: Black [Standard])
+    - GEN_v8_2 (Tag: Untagged, Layer: Default, Pos: (0, -0,68, 0,01), Rot: (0, 0, 0), Scale: (0,83, 0,83, 0,83))
+      - Armature (Tag: Untagged, Layer: Default, Pos: (0, 0,24, 0), Rot: (270,02, 0, 0), Scale: (100, 100, 100))
+        - Torso (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (88,23, 0, 0), Scale: (1, 1, 1))
+          - back_2 (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (352,26, 0, 0), Scale: (1, 1, 1))
+            - Neck (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (16,38, 0, 0), Scale: (1, 1, 1))
+              - Head (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (356,37, 0, 0), Scale: (1, 1, 1))
+            - shoulder_1 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (358,77, 354,74, 105,07), Scale: (1, 1, 1))
+              - shoulder_2 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (357,9, 340,47, 143,36), Scale: (1, 1, 1))
+                - arm L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (337,96, 313,24, 146,97), Scale: (1, 1, 1))
+                  - Hand_L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (319,21, 255,46, 228,94), Scale: (0,92, 0,92, 0,92))
+                      * FastIKFabric (enabled: True)
+                      * XRHandController (enabled: True)
+                      * Animator (enabled: True)
+                      * PhotonAnimatorView (enabled: True)
+                    - wrist_big L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+                      - finger_big_1 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (334,85, 8,84, 317,74), Scale: (1, 1, 1))
+                        - finger_big_2 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (2,08, 358,68, 354,26), Scale: (1, 1, 1))
+                    - wrist_index L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (342,42, 326,65, 310,66), Scale: (1, 1, 1))
+                      - finger_index_1 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (331,39, 1,5, 2,88), Scale: (1, 1, 1))
+                        - finger_index_2 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (349,96, 359,14, 9,6), Scale: (1, 1, 1))
+                    - wrist_little L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (327,8, 33,2, 257,25), Scale: (1, 1, 1))
+                      - finger_little_1 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (16,37, 3,83, 26,14), Scale: (1, 1, 1))
+                        - finger_little_2 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (359,53, 359,93, 17,49), Scale: (1, 1, 1))
+                    - wrist_mid L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (326,32, 356,07, 290,7), Scale: (1, 1, 1))
+                      - finger_mid_1 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (359,81, 359,1, 6,84), Scale: (1, 1, 1))
+                        - finger_mid_2 L (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (352,86, 358,24, 19,71), Scale: (1, 1, 1))
+            - shoulder_1 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (358,77, 5,26, 254,93), Scale: (1, 1, 1))
+              - shoulder_2 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (357,65, 19,08, 218,75), Scale: (1, 1, 1))
+                - arm R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (344,3, 37,08, 212,43), Scale: (1, 1, 1))
+                  - Hand_R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (315,28, 60,68, 130,97), Scale: (0,92, 0,92, 0,92))
+                      * FastIKFabric (enabled: True)
+                      * XRHandController (enabled: True)
+                      * Animator (enabled: True)
+                      * PhotonAnimatorView (enabled: True)
+                    - wrist_big R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+                      - finger_big_1 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (334,85, 351,16, 42,26), Scale: (1, 1, 1))
+                        - finger_big_2 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (2,08, 1,32, 5,74), Scale: (1, 1, 1))
+                    - wrist_index R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (342,42, 33,35, 49,34), Scale: (1, 1, 1))
+                      - finger_index_1 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (331,39, 358,5, 357,12), Scale: (1, 1, 1))
+                        - finger_index_2 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (349,96, 0,86, 350,4), Scale: (1, 1, 1))
+                    - wrist_little R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (327,8, 326,8, 102,75), Scale: (1, 1, 1))
+                      - finger_little_1 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (16,37, 356,17, 333,86), Scale: (1, 1, 1))
+                        - finger_little_2 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (359,53, 0,07, 342,51), Scale: (1, 1, 1))
+                    - wrist_mid R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (326,32, 3,93, 69,3), Scale: (1, 1, 1))
+                      - finger_mid_1 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (359,81, 0,9, 353,16), Scale: (1, 1, 1))
+                        - finger_mid_2 R (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (352,86, 1,76, 340,29), Scale: (1, 1, 1))
+      - body (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (270,02, 0, 0), Scale: (100, 100, 100))
+          * SkinnedMeshRenderer (body (verts: 35210), bones: 34, rootBone: Torso)
+      - NetworkedFingers (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+          * PhotonView (enabled: True)
+    - Text (TMP) (Tag: Untagged, Layer: Default, Pos: (0, -0,22, 0,08), Rot: (25,34, 180, 0), Scale: (0,41, 0,41, 0,41))
+        * MeshRenderer (Mats: LiberationSans SDF Material [TextMeshPro/Mobile/Distance Field])
+        * TextMeshPro (enabled: True)
+        * MeshFilter (TextMeshPro Mesh (verts: 4))
+  - Body (Tag: Untagged, Layer: Default, Pos: (-1,67, 0,77, 1,78), Rot: (0, 0, 0), Scale: (1, 1, 1))
+      * PhotonVRPlayerBody (enabled: True)
+    - BodyCosmetics (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+  - LeftHand (Tag: Untagged, Layer: Default, Pos: (-1,67, 0,89, 1,76), Rot: (0, 0, 0), Scale: (1, 1, 1))
+      * PhotonTransformView (enabled: True)
+    - LeftHandCosmetics (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
+  - RightHand (Tag: Untagged, Layer: Default, Pos: (-1,67, 0,89, 1,76), Rot: (0, 0, 0), Scale: (1, 1, 1))
+      * PhotonTransformView (enabled: True)
+    - RightHandCosmetics (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (0, 0, 0), Scale: (1, 1, 1))
