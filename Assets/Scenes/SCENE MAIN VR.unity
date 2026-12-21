@@ -4078,6 +4078,7 @@ GameObject:
   - component: {fileID: 31332967552567794}
   - component: {fileID: 31332967552567693}
   - component: {fileID: 31332967552567795}
+  - component: {fileID: 31332967552567796}
   m_Layer: 0
   m_Name: PLAYER_body
   m_TagString: Untagged
@@ -4129,6 +4130,39 @@ MonoBehaviour:
   debugHealth: 0
   debugPrestige: 0
   debugIsDead: 0
+--- !u!114 &31332967552567796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 31332967552567695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b36ea2d274b774f46b8309eada9a0a73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::scr_dbg_ArmMeasure
+  cameraTransform: {fileID: 31332969278932811}
+  leftArm:
+    shoulder: {fileID: 0}
+    elbow: {fileID: 0}
+    wrist: {fileID: 0}
+    handTarget: {fileID: 0}
+    modelArmLength: 0
+    currentReach: 0
+    maxReach: 0
+    reachRatio: 0
+    shoulderToCamera: {x: 0, y: 0, z: 0}
+  rightArm:
+    shoulder: {fileID: 0}
+    elbow: {fileID: 0}
+    wrist: {fileID: 0}
+    handTarget: {fileID: 0}
+    modelArmLength: 0
+    currentReach: 0
+    maxReach: 0
+    reachRatio: 0
+    shoulderToCamera: {x: 0, y: 0, z: 0}
 --- !u!4 &31332967776786021
 Transform:
   m_ObjectHideFlags: 0
