@@ -1,0 +1,26 @@
+﻿=== HIERARCHY SUMMARY: GEN_v16 ===
+Date: 25.12.2026 04:55:02
+Total GameObjects: 1
+Root ActiveSelf / ActiveInHierarchy: True / False
+Root Tag / Layer: Untagged / Default (0)
+Root Pos / Rot / Scale: (0, 0, 0) / (270,02, 0, 0) / (100, 100, 100)
+Missing Scripts: 0
+Total Mesh Vertices / Triangles (approx): 9415 / 8520
+
+--- COMPONENT COUNTS ---
+* Transform: 1
+* MeshFilter: 1
+* MeshRenderer: 1
+
+--- SHADERS USED ---
+* Universal Render Pipeline/Lit: 1 material slot(s)
+
+--- QUICK ANOMALY CHECKS ---
+* Non-(1,1,1) or non-uniform local scales: 1
+    - GEN_v16 -> scale (100, 100, 100)
+* SkinnedMeshRenderer with 0 bones: 0
+
+--- FULL HIERARCHY & COMPONENTS ---
+- GEN_v16 (Tag: Untagged, Layer: Default, Pos: (0, 0, 0), Rot: (270,02, 0, 0), Scale: (100, 100, 100))
+    * MeshFilter (BODY_v16_8.5k (verts: 9415))
+    * MeshRenderer (Mats: Material.004 [Universal Render Pipeline/Lit])

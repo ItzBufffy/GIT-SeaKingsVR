@@ -3477,6 +3477,63 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1001 &1798868954
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.127058
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.75571924
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.96283
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
+      propertyPath: m_Name
+      value: GEN_v17_test_model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dc0a33cc907323a47ba78fd74ff36b09, type: 3}
 --- !u!1 &1875604076
 GameObject:
   m_ObjectHideFlags: 0
@@ -4327,45 +4384,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 01216d278b20fce43b99cc5e5bf54653, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VRSwimmingController
-  oceanSampler: {fileID: 0}
-  playerRigidbody: {fileID: 31332967552567794}
-  vrHeadCamera: {fileID: 31332969278932811}
-  leftController: {fileID: 31332967924037615}
-  rightController: {fileID: 31332969614750749}
-  passiveFloatUpSpeed: 1.15
-  buoyancySpring: 10
-  surfaceEyeOffset: 0.28
-  waterLinearDamping: 2.2
-  swimStrokeForce: 3.8
-  maxSwimSpeed: 6.5
-  minHandSpeedToStroke: 0.45
-  requireButtonToSwim: 0
-  leftSwimButton:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Left Swim Button
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 76aa502f-bd6b-4947-8121-b17fc333cb86
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
-  rightSwimButton:
-    m_UseReference: 0
-    m_Action:
-      m_Name: Right Swim Button
-      m_Type: 0
-      m_ExpectedControlType: 
-      m_Id: 3e60aa41-233a-44f9-b8bb-085654c83d34
-      m_Processors: 
-      m_Interactions: 
-      m_SingletonActionBindings: []
-      m_Flags: 0
-      m_Priority: 0
-    m_Reference: {fileID: 0}
 --- !u!143 &31332967776786028
 CharacterController:
   m_ObjectHideFlags: 0
@@ -5683,3 +5701,4 @@ SceneRoots:
   - {fileID: 646613138}
   - {fileID: 714443553}
   - {fileID: 1558856737}
+  - {fileID: 1798868954}
